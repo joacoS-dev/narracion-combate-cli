@@ -1,0 +1,528 @@
+[
+  {
+    "sceneId": "inicio",
+    "text": "Abres los ojos y te quedas mirando fijo el techo de tu cuarto...",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Levantarte",
+        "nextSceneId": "levantarse-de-cama"
+      },
+      {
+        "text": "Quedarte acostado",
+        "nextSceneId": "inicio-acostado"
+      }
+    ]
+  },
+  {
+    "sceneId": "inicio-acostado",
+    "text": "...el viento salado y el humo, todavía siento calor en la cara... ¿Algún día la ciencia conectará la experiencia mental de soñar con el mundo tangible?... ...O con algún otro mundo tangible que no sea el nuestro, quizá... Bueno, basta. Tengo que adelantar el curso hoy, hacer algo de ejercicio, conectar la API... mejor me levanto.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Levantarte",
+        "nextSceneId": "levantarse-de-cama"
+      },
+      {
+        "text": "Quedarte acostado",
+        "nextSceneId": "inicio-acostado-2"
+      }
+    ]
+  },
+  {
+    "sceneId": "inicio-acostado-2",
+    "text": "...luego comence a caer... extraños numeros se proyectaban en el cielo mientras caía... qué sueño tan raro...",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Levantarte",
+        "nextSceneId": "levantarse-de-cama"
+      }
+    ]
+  },
+  {
+    "sceneId": "levantarse-de-cama",
+    "text": "Dejas caer tus piernas por un lado de la cama y te incorporas. Hueles tu remera... aguanta un día más...",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Dar los buenos días a Alexa",
+        "nextSceneId": "alexa"
+      },
+      {
+        "text": "Ir a la cocina",
+        "nextSceneId": "cocina"
+      }
+    ]
+  },
+  {
+    "sceneId": "alexa",
+    "text": "// ¡Buenos días! La hora es ocho horas y treinta minutos. Montevideo amanece con cielo parcialmente nublado y una máxima de 20 grados. Recordatorio del sistema: hoy es un excelente día para hacer algo distinto.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Ir a la cocina",
+        "nextSceneId": "cocina"
+      }
+    ]
+  },
+  {
+    "sceneId": "cocina",
+    "text": "Preparas tu café en modo automático; parece que de manera instintiva pusieras dos cucharaditas de café y media de azúcar, y empiezas a batir al ritmo de los martillazos del edificio que construyen detrás del tuyo... nunca pararán de construir en este lugar...",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Volver a tu cuarto",
+        "nextSceneId": "cuarto-1"
+      }
+    ]
+  },
+  {
+    "sceneId": "cuarto-1",
+    "text": "Vuelves a tu cuarto y, al pasar la puerta, tomas un sorbo de café. Vives en un apartamento pequeño, por lo que no sobra mucho más espacio que el que ocupa tu cama, tu escritorio y tu silla llena de ropa esperando a ser juzgada. Te sientas y apoyas tu taza a un lado... ¿por dónde empiezo?...",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Tomar otro sorbo de café",
+        "nextSceneId": "sorbo-cafe"
+      },
+      {
+        "text": "Colocar contraseña",
+        "nextSceneId": "contrasena"
+      }
+    ]
+  },
+  {
+    "sceneId": "sorbo-cafe",
+    "text": "Das otro sorbo largo. Te despejas un poco la niebla mental de ese sueño extraño.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Colocar contraseña",
+        "nextSceneId": "contrasena"
+      }
+    ]
+  },
+  {
+    "sceneId": "contrasena",
+    "text": "Escribes tu contraseña y el sistema la rechaza. Lo intentas de nuevo; otro error. Exhalas con fastidio y vuelves a teclearla, esta vez despacio, asegurándote de cada carácter. Presionas Enter. La pantalla se congela.\n\nDe pronto los ventiladores  del PC comienzan a girar a máxima velocidad. El brillo del monitor empieza a escalar, volviéndose cegador, obligándote a apartar la vista. Desde las entrañas del gabinete surgen chasquidos secos, pequeños cortocircuitos que huelen a metal quemado. El estruendo se intensifica. Desconcertado, miras por encima de tu hombro: la luz fría de la pantalla proyecta tu sombra gigantesca y deformada contra la pared.\n\nPor instinto, agarras el ratón para intentar apagarlo todo, pero tus dedos se crispan y quedan adheridos al plástico. Un cosquilleo violento, como miles de agujas heladas, te trepa por el brazo. \n\nAnte tus ojos nublados, el marco de la pantalla se estira, avanzando hacia ti hasta devorar por completo tu campo de visión. Y entonces, de golpe, el calor de la máquina desaparece. Solo queda un frío abismal, un vacío que te cala hasta los huesos.\n\nTus párpados caen pesados. Abres la boca para gritar, para pedir ayuda, pero no escuchas tu voz. El silencio es absoluto… y te apagas.\t\t\t\t\t\t\n\nVuelves a tomar conciencia, sin saber si pasaron diez segundos o diez horas.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Abrir los ojos",
+        "nextSceneId": "abrir-los-ojos"
+      }
+    ]
+  },
+  {
+    "sceneId": "abrir-los-ojos",
+    "text": "Abres los ojos con dificultad y fijas la vista en el techo. Tu corazón golpea con fuerza contra tus costillas y el aire parece no alcanzarte.\t\t\tEste no es el techo de tu habitación.\n\nTe incorporas de un salto. ¿Qué es este lugar? ¿Cómo llegaste aquí? Frente a ti, sobre un mostrador iluminado por una luz artificial y fría, resplandece un cartel escrito en un alfabeto completamente ajeno, acompañado por el holograma giratorio de una pizza.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Respirar profundo",
+        "nextSceneId": "mostrador"
+      },
+      {
+        "text": "Dejarte ganar por el miedo",
+        "nextSceneId": "miedo"
+      }
+    ]
+  },
+  {
+    "sceneId": "miedo",
+    "text": "El pánico te nubla el juicio. Empiezas a gritar y a correr sin rumbo, buscando desesperadamente una salida o una explicación. Empujas con violencia la primera puerta que ves, pero solo encuentras un cuarto oscuro. Retrocedes a toda prisa y sueltas de golpe todo el aire que venías conteniendo.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Respirar profundo",
+        "nextSceneId": "mostrador"
+      },
+      {
+        "text": "Dejarte ganar por el miedo",
+        "nextSceneId": "miedo-2"
+      }
+    ]
+  },
+  {
+    "sceneId": "miedo-2",
+    "text": "Vuelves a correr, chocas con fuerza contra otra puerta metálica y forcejeas con el picaporte, pero está sellada por completo. De tu garganta escapa un jadeo ahogado por la desesperación. No hay salida.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Respirar profundo",
+        "nextSceneId": "mostrador"
+      }
+    ]
+  },
+  {
+    "sceneId": "mostrador",
+    "text": "Te acercas con cautela al mostrador. Detrás de la caja registradora se alza una estructura metálica: un poste rígido con un altavoz antiguo que lleva puesto, de forma absurda, un sombrero de cocinero. De pronto, el megáfono cobra vida con un chasquido eléctrico y emite una secuencia de palabras en un idioma incomprensible. Al instante, una pantalla táctil incrustada de tu lado del mostrador se enciende con un destello, desplegando un catálogo visual con distintas opciones. ...¿Esto es... comida?...",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Tocar una de las opciones",
+        "nextSceneId": "pedir-menu-pizzeria"
+      },
+      {
+        "text": "Dejarte ganar por el miedo",
+        "nextSceneId": "miedo-3"
+      }
+    ]
+  },
+  {
+    "sceneId": "miedo-3",
+    "text": "Miras frenéticamente hacia ambos lados, buscando un escondite, pero la habitación comienza a darte vueltas. Intentas dar un paso para volver a correr, pero un pitido agudo y ensordecedor te perfora los tímpanos, clavándote en el sitio.Algo se está acercando por detrás.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Mirar hacia atrás",
+        "nextSceneId": "pelea-1"
+      }
+    ]
+  },
+  {
+    "sceneId": "pedir-menu-pizzeria",
+    "text": "Seleccionas una de las opciones al azar en la pantalla. La máquina detrás de la caja vuelve a emitir esa cadencia robótica e indescifrable. Al terminar, una compuerta metálica se desliza sobre el mostrador y un brazo articulado deposita frente a ti una bandeja con una pizza humeante. De repente, un chillido agudo corta el aire de la pizzería, paralizándote los músculos por completo.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Mirar hacia atrás",
+        "nextSceneId": "pelea-1"
+      }
+    ]
+  },
+  {
+    "sceneId": "pelea-1",
+    "apple": "false",
+    "text": "La puerta principal del local se desgarra como si fuera papel y de ella surge una especie de araña con patas de metal y un centenar de ojos pegados que se mueven sin dirección. Clava sus garras y avanza hacia ti. Reaccionas rápido: tiras del cuerpo de tu cajero y lo sostienes con ambas manos.",
+    "nextSceneIdAftC": "escape-pizzeria",
+    "enemy": "EnemyOne",
+    "type": "combat",
+    "winText": "Logras darle justo en medio del cúmulo de ojos; el bicho gime de dolor y cae de lado.",
+    "looseText": "La araña te clava una de sus patas afiladas y la sangre salpica frente a tus ojos cuando tu pecho se abre a la mitad. Has muerto."
+  },
+  {
+    "sceneId": "escape-pizzeria",
+    "text": "Temblando, dejas caer el tubo de tu mano y sales corriendo hacia la puerta más cercana. La abres con tu propio impulso y tu pie delantero se funde con el suelo. Ves cómo tu campo de visión se nubla por completo y empiezas a caer; gritas y manoteas en el descenso durante algunos minutos hasta sumergirte en una masa de agua.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Emerger y nadar hacia la orilla",
+        "nextSceneId": "orilla-laguna"
+      }
+    ]
+  },
+  {
+    "sceneId": "orilla-laguna",
+    "text": "Llegas a la orilla tosiendo agua y miras a tu alrededor. Tienes un río detrás de ti y, al frente, un bosque frondoso.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Correr hacia el bosque",
+        "nextSceneId": "bosque"
+      },
+      {
+        "text": "Intentar nadar río abajo",
+        "nextSceneId": "rio-muerte"
+      }
+    ]
+  },
+  {
+    "sceneId": "rio-muerte",
+    "text": "En un ataque de pánico vuelves a meterte en el río y sientes cómo la corriente te arrastra. Manoteas e intentas impulsarte mientras el agua te lleva sin remedio, hasta que ya no puedes mantenerte a flote y sientes que todo comienza a apagarse. Has muerto.",
+    "type": "narrative",
+    "dead": "true",
+    "choices": [
+      {
+        "text": "Huir hacia el bosque",
+        "nextSceneId": "bosque"
+      }
+    ]
+  },
+  {
+    "sceneId": "bosque",
+    "text": "Corres hasta quedarte sin oxígeno y pierdes de vista el río. Al frenar, miras a tu alrededor: estás rodeado de árboles tan altos que apenas alcanzas a ver dónde terminan. El clima húmedo te agobia y rompes a llorar. Entre lágrimas, divisas a lo lejos lo que parece la entrada a una casa y corres hacia allí.\n\nAl llegar, encuentras una cabaña de madera con enredaderas trepando por las paredes y un anciano podando. Te mira por encima del hombro y te saluda con una sonrisa.\n\nAnciano: —¡Buenas tardes! ¿Perdiste el curso del río? Si hay algo en lo que pueda ayudarte, avísame.\n\n",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "¿Dónde estoy?",
+        "nextSceneId": "dialogo-anciano-1"
+      },
+      {
+        "text": "¿Quién eres?",
+        "nextSceneId": "dialogo-anciano-1"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-1",
+    "text": "—¡Qué buena pregunta! Pero... ¿será la adecuada? Todos nos angustiamos por respuestas imaginarias a preguntas imaginarias. Toma estas 3 manzanas, estan frescas y recuperan muchos puntos de vida.— dice el anciano amablemente.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "¿puntos de vida? ¡Necesito AYUDA! Yo estaba en mi cuarto y... y... y mi computadora...",
+        "nextSceneId": "dialogo-anciano-2"
+      },
+      {
+        "text": "Respirar profundo y explicar la situación con calma",
+        "nextSceneId": "dialogo-anciano-2"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-2",
+    "text": "—Hum... —exclama el anciano mientras detiene la poda y adopta una actitud nerviosa—. Entonces no eres de por aquí. ¡Rápido, entra! Dentro de mi casa no deberían poder encontrarte.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Entrar a la casa del anciano",
+        "nextSceneId": "dialogo-anciano-3"
+      },
+      {
+        "text": "¡No! ¡Explíqueme qué está pasando YA! ¡NO AGUANTO MÁS!",
+        "nextSceneId": "dialogo-anciano-insiste"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-insiste",
+    "text": "—¡No es seguro quedarnos afuera! ¡Ellos pueden ver a través de cualquier ojo o escuchar a través de cualquier oído! ¡Entra YA! Nos pones en peligro a mí y a mi familia.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Entrar a la casa del anciano",
+        "nextSceneId": "dialogo-anciano-3"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-3",
+    "text": "La casa del anciano es mucho más grande de lo que parecía por fuera. Tienes las pupilas dilatadas por el asombro: distintas especies de pájaros, algunos gigantes y otros diminutos, vuelan por el interior realizando diferentes tareas.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Por favor, dígame dónde estoy",
+        "nextSceneId": "dialogo-anciano-3.1"
+      },
+      {
+        "text": "¿Estos son tus... amigos?",
+        "nextSceneId": "dialogo-anciano-3.2"
+      },
+      {
+        "text": "¿Por qué corríamos peligro fuera de la casa? ¿Quiénes son los que nos pueden ver?",
+        "nextSceneId": "dialogo-anciano-3.3"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-3.1",
+    "text": "—¿Dónde estamos? Hum... —dice el anciano frotándose la barba—. No lo sé con certeza. Dentro de lo más pequeño de otro lugar... Sí, ¡eso! Si estuviéramos en ese otro lugar, quizá ni siquiera podríamos saber que existimos, dependiendo de qué tanto haya avanzado la tecnología allí.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "...Por Dios...",
+        "nextSceneId": "dialogo-anciano-3"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-3.2",
+    "text": "—¡Más que mis amigos, mi familia! Te presento a Pan, Meta, Merilia, Lynn, Sel, Manwe, Bessio ... y el que está dandose contra la ventana, se llama Nico, aun le falta adaptarse a la dinamica de la casa- dice el anciano y me dirige una mirada avergonzada.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Parecen muy agradables",
+        "nextSceneId": "dialogo-anciano-3"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-3.3",
+    "text": "—¿Personas? No, no, ellos no son personas. Bueno, como acabas de descubrir hace poco al parecer, tú tampoco lo eres; al menos no en la manera en que lo entendías antes.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "¡¿Entonces qué son?! ¡¿Por qué me buscan?!",
+        "nextSceneId": "dialogo-anciano-3.4.1"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-3.4.1",
+    "text": "—Antiguamente los llamaban... no recuerdo bien, hace cientos de años que vivo en estos bosques sin saber nada de ellos... creo que los llamaban \"elems\" o algo así. Se encargan de desconectar a cualquier ser que haya tomado conciencia de no estar dentro de su simulación nativa.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "¿Simulación nativa?",
+        "nextSceneId": "dialogo-anciano-4"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-4",
+    "text": "—¡Claro! ¡La simulación en la que naciste! Recuerdo esos tiempos... todo era más fácil. Pero mira el lado bueno: ¡te encontraste conmigo! Puedo ayudarte a convertirte en un caminante de instancias profesional. E incluso, si pones de tu parte, ¡puedes llegar a ser feliz!",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Esto no puede ser... estoy soñando...",
+        "nextSceneId": "dialogo-anciano-5"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-5",
+    "text": "—¡Por supuesto que estas soñando! —responde.\n\n. Segundos después escuchas un estruendo tremendo y se te llena la cara de polvo. Levantas la vista y divisas un tren. Sí, un tren: la parte delantera acaba de incrustarse en la casa y arroya al anciano que queda tumbado boca abajo.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "¿Qué... mierda?",
+        "nextSceneId": "pelea-2"
+      }
+    ]
+  },
+  {
+    "sceneId": "pelea-2",
+    "apple": "true",
+    "text": "Dos hombres con trajes grises bajan del tren. Los pájaros estallan en un canto desesperado y dos de ellos se aferran con fuerza a tus muñecas, apuntando sus picos afilados hacia el frente. Al principio intentas sacudírtelos, pero enseguida lo entiendes: no te atacan, se han ofrecido como armas para que te defiendas.",
+    "nextSceneIdAftC": "dialogo-anciano-6",
+    "enemy": "EnemyTwo",
+    "type": "combat",
+    "winText": "En un agil movimiento logras desgarrar el abdomen de ambos hombres y estos caen de cara al suelo sin emitir sonido.",
+    "looseText": "Uno de los hombres te sostiene, mientras el otro introduce por tu boca su tercer brazo, desgarra tu mandibula y te asfixias. Has muerto."
+  },
+  {
+    "sceneId": "dialogo-anciano-6",
+    "text": "Con los brazos aún temblando, corres hacia el anciano. Yace tendido en el suelo, luchando por mantenerse despierto mientras intenta captar tu mirada. —Escúchame... tienes que subir al tren. En mi aliento reside el hilo que ejecuta este bosque y todo lo que lo rodea. Cuando muera, este lugar entero quedará desasignado —susurra, aferrándose a sus últimas fuerzas.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "¡No! ¡Vendrás conmigo!",
+        "nextSceneId": "dialogo-anciano-7"
+      },
+      {
+        "text": "¿Desasignado? ¿De qué hablas?",
+        "nextSceneId": "dialogo-anciano-7"
+      }
+    ]
+  },
+  {
+    "sceneId": "dialogo-anciano-7",
+    "text": "Una tos seca lo interrumpe y sus ojos pierden foco por un instante. —¡Sube a ese tren ya mismo! Todo esto va a colapsar en cualquier momento —alcanza a decir.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Subir al tren",
+        "nextSceneId": "bosque-escape"
+      }
+    ]
+  },
+  {
+    "sceneId": "bosque-escape",
+    "text": "Apenas cruzas las puertas, te encuentras frente a un panel repleto de botones sin etiquetar. El bosque afuera empieza a vibrar como una pantalla mal sintonizada. «Al diablo...». Aprietas varios comandos a la vez con ambas manos. Un zumbido grave sacude la cabina y una fuerza G brutal te aplasta contra el asiento hasta que todo se vuelve negro.\n\nDespiertas mareado, con un pitido en los oídos. El tren está en completo silencio.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Salir del tren",
+        "nextSceneId": "isla"
+      }
+    ]
+  },
+  {
+    "sceneId": "isla",
+    "text": "Salís de la cabina y el aire salado te golpea la cara. Ya no hay bosque: estás en medio de una pequeña isla de pastizales grises y rocas afiladas, con un único faro alzándose en la costa. Sin otra opción, te encaminas hacia la torre en busca de respuestas.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Entrar al faro",
+        "nextSceneId": "faro-interior"
+      }
+    ]
+  },
+  {
+    "sceneId": "faro-interior",
+    "text": "El interior del faro no tiene muebles, solo muchos soportes en las paredes con arcos de madera de distintos tamaños y carcajes llenos de flechas. «¿Qué...? ¡Nada de esto tiene sentido!», gritas mientras el pánico te oprime el pecho. Sin embargo, tus manos se mueven solas: tomas un arco y un carcaj, como si una memoria ajena te dictara que los vas a necesitar. Empiezas a subir por la escalera de madera en espiral.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Seguir subiendo",
+        "nextSceneId": "subir-escaleras"
+      },
+      {
+        "text": "Mirar por una rendija que hace de ventana",
+        "nextSceneId": "dragon-aviso"
+      }
+    ]
+  },
+  {
+    "sceneId": "dragon-aviso",
+    "text": "Te asomas al exterior. Por una fracción de segundo, toda la luz se extingue y tu campo de visión se tiñe de negro, como si una sombra colosal hubiera cortado el cielo frente a tus ojos.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Seguir subiendo",
+        "nextSceneId": "subir-escaleras"
+      }
+    ]
+  },
+  {
+    "sceneId": "subir-escaleras",
+    "text": "Llegas al final de la escalera y empujas una escotilla pesada. Al salir a la terraza exterior, el viento de mar te despeina. La parte superior del faro es una terraza de madera, rodeada por una baranda gastada y, en el centro, una bombilla gigante permanece apagada. No hay nada más que océano hasta donde alcanza la vista; el agua se funde con el cielo en una calma extraña... casi hermosa.\n\nUn rugido ensordecedor quiebra la paz. Frente a ti, recortada contra las nubes, emerge una criatura alada de tamaño descomunal. Su piel negra y corrugada parece piedra quemada, y dos ojos violetas se clavan directamente en los tuyos.",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Montar una flecha en el arco",
+        "nextSceneId": "pelea-3"
+      }
+    ]
+  },
+  {
+    "sceneId": "pelea-3",
+    "apple": "false",
+    "text": "La bestia arquea el cuello hacia atrás y escupe una llamarada cegadora. Te arrojas a un lado justo a tiempo, sintiendo el calor lamerte la espalda mientras la madera del faro estalla en llamas...",
+    "nextSceneIdAftC": "faro-decision",
+    "enemy": "EnemyThree",
+    "type": "combat",
+    "winText": "Con los dientes apretados por las quemaduras en el torso y los ojos llorando por el humo espeso, tensas la cuerda una última vez. La flecha se clava limpia en uno de los ojos del dragón. Con un alarido que hace vibrar el faro, la criatura se desploma en el aire y se aleja entre las nubes.",
+    "looseText": "Las llamas te cierran el paso. La criatura desciende en picada, sus garras te arrancan de la baranda y el fuego termina por consumirlo todo. Has muerto."
+  },
+  {
+    "sceneId": "faro-decision",
+    "text": "Te aferras a la baranda mientras el incendio devora el último rincón de madera intacta. El humo espeso te nubla la vista y cada bocanada de aire te quema los pulmones. El mareo te envuelve en una calma irreal...",
+    "type": "narrative",
+    "choices": [
+      {
+        "text": "Dejarte caer por el borde",
+        "nextSceneId": "final"
+      },
+      {
+        "text": "Quedarte en el faro",
+        "nextSceneId": "faro-muerte"
+      }
+    ]
+  },
+  {
+    "sceneId": "faro-muerte",
+    "text": "El humo te asfixia hasta que pierdes las fuerzas. Caes de costado sobre las tablas ardientes mientras la conciencia se apaga y el fuego reclama tu cuerpo. Has muerto.",
+    "type": "narrative",
+    "dead": "true",
+    "choices": [
+      {
+        "text": "N/A",
+        "nextSceneId": "N/A"
+      }
+    ]
+  },
+  {
+    "sceneId": "final",
+    "text": "Sueltas la baranda. En lugar de miedo, sientes un éxtasis absoluto mientras caes al vacío. Alrededor, el cielo empieza a resquebrajarse y líneas de números se proyectan sobre las nubes... el viento salado y el humo... todavía siento el calor en la cara... ...¿Algún día la ciencia logrará conectar el mundo de los sueños con lo tangible?... Bueno, basta. Hoy tengo que adelantar el curso, hacer algo de ejercicio, conectar la API... mejor me levanto.",
+    "type": "narrative",
+    "dead": "true",
+    "choices": [
+      {
+        "text": "N/A",
+        "nextSceneId": "N/A"
+      }
+    ]
+  }
+]
