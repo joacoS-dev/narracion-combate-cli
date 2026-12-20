@@ -272,7 +272,7 @@
   },
   {
     "sceneId": "dialogo-anciano-2",
-    "text": "—Hum... —exclama el anciano mientras detiene la poda y adopta una actitud nerviosa—. Entonces no eres de por aquí. ¡Rápido, entra! Dentro de mi casa no deberían poder encontrarte.",
+    "text": "—Hum... —exclama el anciano mientras detiene la poda y adopta una actitud nerviosa—. Entonces no eres de por aquí. Dentro de mi casa puedo responder tus preguntas más...tranquilos.",
     "type": "narrative",
     "choices": [
       {
@@ -287,7 +287,7 @@
   },
   {
     "sceneId": "dialogo-anciano-insiste",
-    "text": "—¡No es seguro quedarnos afuera! ¡Ellos pueden ver a través de cualquier ojo o escuchar a través de cualquier oído! ¡Entra YA! Nos pones en peligro a mí y a mi familia.",
+    "text": "—No es seguro que te lo explique aquí afuera... Ellos pueden ver a través de cualquier ojo o escuchar a través de cualquier oído. No quiero poner en peligro a mis amigos...",
     "type": "narrative",
     "choices": [
       {
@@ -298,7 +298,7 @@
   },
   {
     "sceneId": "dialogo-anciano-3",
-    "text": "La casa del anciano es mucho más grande de lo que parecía por fuera. Tienes las pupilas dilatadas por el asombro: distintas especies de pájaros, algunos gigantes y otros diminutos, vuelan por el interior realizando diferentes tareas.",
+    "text": "La casa del anciano es mucho más grande de lo que parecía por fuera. Tienes las pupilas dilatadas por el asombro: distintas especies de pájaros, algunos gigantes y otros diminutos, vuelan por el interior realizando diferentes tareas y entonando distintas melodías.",
     "type": "narrative",
     "choices": [
       {
@@ -310,7 +310,7 @@
         "nextSceneId": "dialogo-anciano-3.2"
       },
       {
-        "text": "¿Por qué corríamos peligro fuera de la casa? ¿Quiénes son los que nos pueden ver?",
+        "text": "...dejando los pajaros de lado... ¿quienes son las personas que nos ''pueden ver''?",
         "nextSceneId": "dialogo-anciano-3.3"
       }
     ]
@@ -343,7 +343,7 @@
     "type": "narrative",
     "choices": [
       {
-        "text": "¡¿Entonces qué son?! ¡¿Por qué me buscan?!",
+        "text": "¡¿Entonces qué son?!",
         "nextSceneId": "dialogo-anciano-3.4.1"
       }
     ]

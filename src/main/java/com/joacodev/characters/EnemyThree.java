@@ -10,6 +10,6 @@ public class EnemyThree extends Enemy{
     public void useHability(Player player){
         this.attack(player);
         this.attack(player);
-        System.out.println("El Dragón te alcanza con un aletazo desgarrando la piel de tu pierna, infligiéndote 44 de daño, dejandote con"+" "+player.getHealth()+" "+"puntos de vida." );
+        System.out.println("El Dragón te alcanza con un aletazo desgarrando la piel de tu pierna, infligiéndote" + " " + this.getdamage()+" "+"dejandote con"+" "+player.getHealth()+" "+"puntos de vida." );
     }
 }
